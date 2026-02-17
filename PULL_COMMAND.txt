@@ -1,0 +1,31 @@
+================================================================================
+DOCKER PULL COMMAND FOR EVALUATION
+================================================================================
+
+To pull and run this application from Docker Hub:
+
+docker pull YOUR_USERNAME/population-explorer:latest
+docker run -p 8080:80 YOUR_USERNAME/population-explorer:latest
+
+Access the application at: http://localhost:8080
+
+================================================================================
+DEPLOYMENT STEPS (For applicant to complete):
+================================================================================
+
+1. Build the image:
+   docker build -t population-explorer:latest .
+
+2. Tag for Docker Hub (replace YOUR_USERNAME):
+   docker tag population-explorer:latest YOUR_USERNAME/population-explorer:latest
+
+3. Login to Docker Hub:
+   docker login
+
+4. Push to Docker Hub:
+   docker push YOUR_USERNAME/population-explorer:latest
+
+5. Share the pull command with evaluators (replace YOUR_USERNAME):
+   docker pull YOUR_USERNAME/population-explorer:latest
+
+================================================================================
